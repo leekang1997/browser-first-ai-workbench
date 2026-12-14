@@ -148,3 +148,10 @@ no port-forwarding war with Remote-SSH.
 ---
 
 本文以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh) 授权，署名「likang」。欢迎转载，注明出处即可。
+
+---
+
+## 续篇
+
+- [70 个 DSH 标签，电脑越来越卡：一次只改浏览器的排查与修复](dsh-web-tabs-cpu.md)
+- 配套 Chrome 扩展：[`extensions/dsh-no-anim/`](extensions/dsh-no-anim/)

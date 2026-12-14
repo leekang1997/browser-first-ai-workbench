@@ -1,0 +1,11 @@
+*, *::before, *::after {
+  animation: none !important;
+  transition: none !important;
+}
+[class*="turnStatus"] {
+  background-position: 0 0 !important;
+  background-size: 100% 100% !important;
+}
+[data-shimmer] > span[aria-hidden="true"] {
+  display: none !important;
+}

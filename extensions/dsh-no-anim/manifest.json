@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "DSH No Animation & Auto Sync",
+  "version": "1.6",
+  "description": "Stops DSH shimmer repaint and puts hidden DSH tabs to sleep without closing them; clicking reloads fresh results.",
+  "permissions": [
+    "alarms",
+    "scripting",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.5/*"
+  ],
+  "background": {
+    "service_worker": "sw.js"
+  },
+  "action": {
+    "default_title": "Re-inject DSH CSS and sleep idle DSH tabs"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://127.0.0.5/*"
+      ],
+      "css": [
+        "no-anim.css"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "http://127.0.0.5/*"
+      ],
+      "js": [
+        "auto-sync.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
